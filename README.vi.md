@@ -10,6 +10,8 @@
 
 [Website](https://maimascot.online/) · [X @maimascotbsc](https://x.com/maimascotbsc) · [Flap](https://flap.sh/bnb/0x46d67deb8333ece606b57eb2b68b0576b2db7777) · [BscScan](https://bscscan.com/token/0x46d67deb8333ece606b57eb2b68b0576b2db7777)
 
+dApp linh vật và trò chơi đoán từ cho trẻ em do người hâm mộ thực hiện, có bộ đếm quyên góp on-chain realtime, xây dựng trên **BNB Smart Chain (BSC)**.
+
 </div>
 
 > MAI là dự án cộng đồng **do người hâm mộ thực hiện**, không liên kết, không được phát hành hay bảo trợ bởi Giggle Academy, Binance hoặc BNB Chain.
@@ -27,7 +29,27 @@ Học phải vui như chơi, và việc tốt phải nhìn thấy được.
 
 Đây là các mục tiêu của dự án. Repo này là bước đầu tiên: dapp landing page của MAI.
 
-## Trong dapp có gì
+## Công nghệ (Technology Stack)
+
+- **Blockchain**: BNB Smart Chain (BSC)
+- **Smart contract**: token thuế $MAI và các contract đi kèm, triển khai qua Flap (mã nguồn contract không nằm trong repo này)
+- **Frontend**: HTML, CSS và JavaScript thuần; đọc BSC bằng JSON-RPC `eth_call`
+- **Hosting**: Caddy trong Docker, trên Railway
+- **Cấu hình**: [`bsc.config.json`](bsc.config.json) liệt kê mạng, node RPC và địa chỉ contract mà `script.js` sử dụng
+
+## Mạng hỗ trợ (Supported Networks)
+
+- **BNB Smart Chain Mainnet** (Chain ID: 56)
+
+Chưa triển khai trên testnet.
+
+## Địa chỉ contract (Contract Addresses)
+
+| Mạng | Token | Xử lý thuế | Chia thưởng |
+| --- | --- | --- | --- |
+| BNB Mainnet | `0x46d67deb8333ece606b57eb2b68b0576b2db7777` | `0xd7d575c749a6bd9a42146e57fd9555d808b61adb` | `0xcb4463b415d4c707d8530aa6678b1bdd24dc099e` |
+
+## Tính năng (Features)
 
 | Tính năng | Mô tả |
 | --- | --- |
@@ -81,17 +103,14 @@ Trang web đọc trực tiếp BNB Chain từ trình duyệt qua các node RPC c
 - Giá trị USD là ước tính theo giá USDT/WBNB hiện tại trên PancakeSwap.
 - Tự cập nhật mỗi 30 giây khi trang đang mở.
 
-## Công nghệ
-
-HTML, CSS và JavaScript thuần. Không framework, không cần build. Chạy bằng Caddy trong Docker, triển khai trên Railway.
-
 ```
-index.html   nội dung trang
-style.css    giao diện và hiệu ứng
-script.js    đa ngôn ngữ, mini game, bộ đếm, bài X
-assets/      hình linh vật
-Dockerfile   image Caddy
-Caddyfile    cấu hình server và cache
+index.html        nội dung trang
+style.css         giao diện và hiệu ứng
+script.js         đa ngôn ngữ, mini game, bộ đếm, bài X
+assets/           hình linh vật
+Dockerfile        image Caddy
+bsc.config.json   mạng BSC và địa chỉ contract
+Caddyfile         cấu hình server và cache
 ```
 
 ## Chạy trên máy

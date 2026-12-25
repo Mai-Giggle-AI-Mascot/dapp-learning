@@ -1,0 +1,14 @@
+{
+  "network": "BNB Smart Chain Mainnet",
+  "chainId": 56,
+  "nativeCurrency": "BNB",
+  "explorer": "https://bscscan.com",
+  "rpcUrls": ["https://bsc-dataseed.bnbchain.org", "https://bsc-rpc.publicnode.com"],
+  "contracts": {
+    "maiToken": "0x46d67deb8333ece606b57eb2b68b0576b2db7777",
+    "taxProcessor": "0xd7d575c749a6bd9a42146e57fd9555d808b61adb",
+    "dividend": "0xcb4463b415d4c707d8530aa6678b1bdd24dc099e",
+    "donationWallet": "0xC7f501D25Ea088aeFCa8B4b3ebD936aAe12bF4A4",
+    "pancakeSwapUsdtWbnbPair": "0x16b9a82891338f9bA80E2D6970FddA79D1eb0daE"
+  }
+}

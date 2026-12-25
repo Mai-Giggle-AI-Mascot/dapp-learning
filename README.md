@@ -10,6 +10,8 @@
 
 [Website](https://maimascot.online/) · [X @maimascotbsc](https://x.com/maimascotbsc) · [Flap](https://flap.sh/bnb/0x46d67deb8333ece606b57eb2b68b0576b2db7777) · [BscScan](https://bscscan.com/token/0x46d67deb8333ece606b57eb2b68b0576b2db7777)
 
+A fan-made, kid-friendly word game and mascot dApp with a live on-chain donation tracker, built on **BNB Smart Chain (BSC)**.
+
 </div>
 
 > MAI is a **fan-made** community project. It is not affiliated with, issued or endorsed by Giggle Academy, Binance or BNB Chain.
@@ -27,7 +29,27 @@ Learning should feel like play, and doing good should be easy to see.
 
 These are the project's goals. This repository holds the first step: the MAI landing dapp.
 
-## What is inside the dapp
+## Technology Stack
+
+- **Blockchain**: BNB Smart Chain (BSC)
+- **Smart contracts**: the $MAI tax token and its companion contracts, deployed through Flap (their source is not part of this repository)
+- **Frontend**: HTML, CSS and vanilla JavaScript; BSC is read with JSON-RPC `eth_call`
+- **Hosting**: Caddy in Docker, on Railway
+- **Configuration**: [`bsc.config.json`](bsc.config.json) lists the network, RPC nodes and contract addresses that `script.js` uses
+
+## Supported Networks
+
+- **BNB Smart Chain Mainnet** (Chain ID: 56)
+
+There is no testnet deployment.
+
+## Contract Addresses
+
+| Network | Token Contract | Tax Processor | Dividend Contract |
+| --- | --- | --- | --- |
+| BNB Mainnet | `0x46d67deb8333ece606b57eb2b68b0576b2db7777` | `0xd7d575c749a6bd9a42146e57fd9555d808b61adb` | `0xcb4463b415d4c707d8530aa6678b1bdd24dc099e` |
+
+## Features
 
 | Feature | Description |
 | --- | --- |
@@ -81,17 +103,14 @@ The page reads BNB Chain directly from the browser through public RPC nodes. The
 - The USD value is an estimate from the current PancakeSwap USDT/WBNB price.
 - It refreshes every 30 seconds while the page is open.
 
-## Tech stack
-
-Plain HTML, CSS and JavaScript. No framework and no build step. Served by Caddy in Docker, deployed on Railway.
-
 ```
-index.html   page content
-style.css    styles and animations
-script.js    translations, mini game, live tracker, X posts
-assets/      mascot images
-Dockerfile   Caddy image
-Caddyfile    server and cache rules
+index.html        page content
+style.css         styles and animations
+script.js         translations, mini game, live tracker, X posts
+assets/           mascot images
+Dockerfile        Caddy image
+bsc.config.json   BSC network and contract addresses
+Caddyfile         server and cache rules
 ```
 
 ## Run it locally

@@ -10,6 +10,8 @@
 
 [官网](https://maimascot.online/) · [X @maimascotbsc](https://x.com/maimascotbsc) · [Flap](https://flap.sh/bnb/0x46d67deb8333ece606b57eb2b68b0576b2db7777) · [BscScan](https://bscscan.com/token/0x46d67deb8333ece606b57eb2b68b0576b2db7777)
 
+一个粉丝自制、适合儿童的猜词游戏与吉祥物 dApp，带链上实时捐赠追踪，构建于 **BNB Smart Chain (BSC)**。
+
 </div>
 
 > MAI 是**粉丝自制**的社区项目，与 Giggle Academy、Binance 或 BNB Chain 没有任何关联，并非由其发行或认可。
@@ -27,7 +29,27 @@
 
 以上是项目的目标。本仓库是第一步：MAI 落地页 dapp。
 
-## dapp 功能
+## 技术栈 (Technology Stack)
+
+- **区块链**：BNB Smart Chain (BSC)
+- **智能合约**：$MAI 税收代币及其配套合约，通过 Flap 部署（合约源码不在本仓库）
+- **前端**：HTML、CSS 和原生 JavaScript，通过 JSON-RPC `eth_call` 读取 BSC
+- **托管**：Docker 中的 Caddy，部署于 Railway
+- **配置**：[`bsc.config.json`](bsc.config.json) 列出 `script.js` 使用的网络、RPC 节点和合约地址
+
+## 支持的网络 (Supported Networks)
+
+- **BNB Smart Chain 主网**（链 ID：56）
+
+没有测试网部署。
+
+## 合约地址 (Contract Addresses)
+
+| 网络 | 代币合约 | 税务处理合约 | 分红合约 |
+| --- | --- | --- | --- |
+| BNB 主网 | `0x46d67deb8333ece606b57eb2b68b0576b2db7777` | `0xd7d575c749a6bd9a42146e57fd9555d808b61adb` | `0xcb4463b415d4c707d8530aa6678b1bdd24dc099e` |
+
+## 功能 (Features)
 
 | 功能 | 说明 |
 | --- | --- |
@@ -81,17 +103,14 @@
 - 美元价值按 PancakeSwap USDT/WBNB 当前价格估算。
 - 页面打开时每 30 秒刷新一次。
 
-## 技术栈
-
-纯 HTML、CSS 和 JavaScript，无框架、无需构建。在 Docker 中由 Caddy 提供服务，部署于 Railway。
-
 ```
-index.html   页面内容
-style.css    样式与动画
-script.js    多语言、小游戏、实时追踪、X 帖子
-assets/      吉祥物图片
-Dockerfile   Caddy 镜像
-Caddyfile    服务器与缓存规则
+index.html        页面内容
+style.css         样式与动画
+script.js         多语言、小游戏、实时追踪、X 帖子
+assets/           吉祥物图片
+Dockerfile        Caddy 镜像
+bsc.config.json   BSC 网络与合约地址
+Caddyfile         服务器与缓存规则
 ```
 
 ## 本地运行
