@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#55bdfb">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MAI — Your Giggle Companion (Fan Mascot)">
+  <meta property="og:description" content="A fan-made bunny mascot who loves learning, building and sharing. Not affiliated with Giggle Academy.">
+  <meta property="og:url" content="https://maimascot.online/">
+  <meta property="og:image" content="https://maimascot.online/assets/mai.png">
+  <meta name="twitter:card" content="summary">
+  <title>MAI — Your Giggle Companion (Fan Mascot)</title>
+  <meta name="description" content="MAI is a fan-made bunny mascot who loves learning, building and sharing. AI × Education × BNB Chain. Not affiliated with Giggle Academy.">
+  <link rel="icon" href="assets/mai-96.png">
+  <link rel="apple-touch-icon" href="assets/mai-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top">
+    <img src="assets/mai-96.png" alt="" width="44" height="44">
+    <span>MAI</span>
+  </a>
+  <nav class="links" aria-label="Main">
+    <a href="#about" data-i18n="navAbout">Meet MAI</a>
+    <a href="#pillars" data-i18n="navPillars">What we love</a>
+    <a href="#play" data-i18n="navPlay">Play</a>
+    <a href="#path" data-i18n="navPath">Adventure</a>
+    <a href="#token">$MAI</a>
+    <a href="#posts" data-i18n="navPosts">Posts</a>
+  </nav>
+  <div class="lang" id="lang">
+    <button type="button" class="lang-toggle" id="langToggle" aria-expanded="false" aria-controls="langMenu" aria-label="Language: English">
+      <span id="langFlag"><svg class="flag" viewBox="0 0 60 40" aria-hidden="true"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="M0 0l60 40M60 0L0 40"/><path stroke="#c8102e" stroke-width="4" d="M0 0l60 40M60 0L0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/></svg></span><b id="langCode">EN</b><i aria-hidden="true"></i>
+    </button>
+    <ul class="lang-menu" id="langMenu" hidden>
+      <li><button type="button" data-lang="en" lang="en" aria-pressed="true"><svg class="flag" viewBox="0 0 60 40" aria-hidden="true"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="M0 0l60 40M60 0L0 40"/><path stroke="#c8102e" stroke-width="4" d="M0 0l60 40M60 0L0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/></svg><span>English</span></button></li>
+      <li><button type="button" data-lang="vi" lang="vi" aria-pressed="false"><svg class="flag" viewBox="0 0 60 40" aria-hidden="true"><path fill="#da251d" d="M0 0h60v40H0z"/><path fill="#ff0" d="M30.0 8.0L32.7 16.3L41.4 16.3L34.4 21.4L37.1 29.7L30.0 24.6L22.9 29.7L25.6 21.4L18.6 16.3L27.3 16.3Z"/></svg><span>Tiếng Việt</span></button></li>
+      <li><button type="button" data-lang="zh" lang="zh-CN" aria-pressed="false"><svg class="flag" viewBox="0 0 60 40" aria-hidden="true"><path fill="#de2910" d="M0 0h60v40H0z"/><path fill="#ffde00" d="M10.0 4.0L11.3 8.1L15.7 8.1L12.2 10.7L13.5 14.9L10.0 12.3L6.5 14.9L7.8 10.7L4.3 8.1L8.7 8.1ZM18.1 5.1L19.2 3.9L18.3 2.6L19.8 3.2L20.9 2.0L20.7 3.6L22.2 4.2L20.6 4.6L20.5 6.1L19.7 4.8ZM21.8 8.3L23.3 7.6L23.0 6.0L24.1 7.2L25.6 6.5L24.8 7.9L25.9 9.0L24.4 8.8L23.6 10.2L23.4 8.6ZM21.9 13.4L23.5 13.3L23.9 11.8L24.5 13.3L26.1 13.2L24.8 14.2L25.4 15.7L24.0 14.8L22.8 15.8L23.2 14.3ZM18.3 16.6L19.8 17.2L20.8 15.9L20.7 17.5L22.2 18.1L20.7 18.5L20.6 20.1L19.7 18.8L18.2 19.2L19.2 18.0Z"/></svg><span>中文</span></button></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="sky" aria-hidden="true">
+      <div class="sun"></div>
+      <div class="cloud c1"></div>
+      <div class="cloud c2"></div>
+      <div class="cloud c3"></div>
+      <div id="sparkles"></div>
+    </div>
+
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="chip"><span class="dot"></span><span data-i18n="chip">Fan-made mascot · AI × Education × BNB Chain</span></p>
+        <h1>
+          <span data-i18n="h1a">Hi, I'm</span> <span class="name">MAI</span><br>
+          <span class="sub" data-i18n="h1b">your Giggle Companion!</span>
+        </h1>
+        <p class="lead" data-i18n="lead">A little yellow bunny with big curious eyes. I turn learning into a game, ideas into things you can build, and good things into things you share.</p>
+        <div class="actions">
+          <a class="btn primary" href="#play" data-i18n="ctaPlay">Play with MAI</a>
+          <a class="btn ghost" href="https://x.com/maimascotbsc" target="_blank" rel="noopener" data-i18n="ctaFollow">Follow on X</a>
+        </div>
+      </div>
+
+      <div class="hero-stage">
+        <div class="rainbow" aria-hidden="true"></div>
+        <div class="bubble" id="bubble" aria-live="polite" data-i18n="bubbleHello">Tap me! 👋</div>
+        <button class="mascot-btn" id="heroMascot" type="button" aria-label="Say hello to MAI">
+          <span data-mascot="wave"><img src="assets/mai.webp" alt="MAI the yellow bunny" width="400" height="400"></span>
+        </button>
+        <span class="float f1" aria-hidden="true">📘</span>
+        <span class="float f2" aria-hidden="true">✏️</span>
+        <span class="float f3" aria-hidden="true">⭐</span>
+        <span class="float f4" aria-hidden="true">🧩</span>
+        <span class="float f5" aria-hidden="true">🦋</span>
+        <span class="float f6" aria-hidden="true">🎈</span>
+      </div>
+    </div>
+
+    <div class="flowers" aria-hidden="true"><span>🌷</span><span>🌼</span><span>🌸</span><span>🥕</span><span>🌼</span><span>🌷</span></div>
+    <div class="hills" aria-hidden="true">
+      <svg viewBox="0 0 1440 180" preserveAspectRatio="none">
+        <path class="hill-back" d="M0 90C220 20 430 40 640 90s420 40 560-10 190-40 240-30v130H0Z"/>
+        <path class="hill-front" d="M0 140c200-60 380-40 600-5s400 20 560-20 220-10 280 5v60H0Z"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="track" id="track">
+      <span>Learn</span><i>★</i><span>Build</span><i>★</i><span>Contribute</span><i>★</i><span>Giggle</span><i>★</i>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="wrap about-grid">
+      <figure class="polaroid reveal">
+        <img src="assets/mai.webp" alt="MAI standing and smiling on a sky-blue background" width="400" height="400" loading="lazy">
+        <figcaption data-i18n="polaroid">That's me! 🐰</figcaption>
+      </figure>
+      <div>
+        <p class="eyebrow reveal" data-i18n="aboutEyebrow">Meet MAI</p>
+        <h2 class="reveal" data-i18n="aboutTitle">Small bunny, big curiosity</h2>
+        <p class="reveal" data-i18n="aboutText">MAI is a community mascot inspired by the joy of free learning. MAI asks lots of questions, isn't afraid of mistakes, and always cheers for friends.</p>
+        <ul class="traits">
+          <li class="reveal"><span>🔍</span><div><b data-i18n="t1">Curious</b><p data-i18n="t1d">“Why?” is my favourite word.</p></div></li>
+          <li class="reveal"><span>💪</span><div><b data-i18n="t2">Brave</b><p data-i18n="t2d">A mistake is just practice in disguise.</p></div></li>
+          <li class="reveal"><span>💛</span><div><b data-i18n="t3">Kind</b><p data-i18n="t3d">Learning is more fun together.</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PILLARS -->
+  <section class="section blue" id="pillars">
+    <div class="wrap">
+      <p class="eyebrow center reveal" data-i18n="pillEyebrow">What we love</p>
+      <h2 class="center reveal" data-i18n="pillTitle">Learn · Build · Contribute</h2>
+      <div class="cards">
+        <article class="card reveal tilt">
+          <div class="icon yellow">📚</div>
+          <h3 data-i18n="c1">Learn</h3>
+          <p data-i18n="c1d">Bite-sized discoveries with AI as a patient study buddy. A new word, a new idea, every day.</p>
+          <span class="tag">Education</span>
+        </article>
+        <article class="card reveal tilt">
+          <div class="icon pink">🛠️</div>
+          <h3 data-i18n="c2">Build</h3>
+          <p data-i18n="c2d">Draw it, code it, make it. Playing with AI tools turns “I wonder…” into “I made it!”</p>
+          <span class="tag">AI</span>
+        </article>
+        <article class="card reveal tilt">
+          <div class="icon green">🤝</div>
+          <h3 data-i18n="c3">Contribute</h3>
+          <p data-i18n="c3d">Share what you know and help the next friend. Our community gathers around BNB Chain.</p>
+          <span class="tag">BNB Chain</span>
+        </article>
+      </div>
+      <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+    </div>
+  </section>
+
+  <!-- GAME -->
+  <section class="section" id="play">
+    <div class="wrap">
+      <p class="eyebrow center reveal" data-i18n="gameEyebrow">Play time</p>
+      <h2 class="center reveal" data-i18n="gameTitle">Guess the word with MAI</h2>
+      <p class="center reveal" data-i18n="gameText">Look at the picture and pick the English word. Collect 5 stars!</p>
+
+      <div class="game reveal">
+        <div class="game-mai" id="gameMai"><span data-mascot></span></div>
+        <div class="game-board">
+          <div class="stars" id="stars" role="img" aria-label="0 of 5 stars"></div>
+          <div class="picture" id="picture">🍎</div>
+          <div class="choices" id="choices"></div>
+          <p class="feedback" id="feedback" aria-live="polite"></p>
+          <button class="btn primary" id="again" type="button" hidden data-i18n="again">Play again</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PATH -->
+  <section class="section green" id="path">
+    <div class="wrap">
+      <p class="eyebrow center reveal" data-i18n="pathEyebrow">Adventure map</p>
+      <h2 class="center reveal" data-i18n="pathTitle">Hop along with MAI</h2>
+      <ol class="path">
+        <li class="reveal"><span class="step">1</span><b data-i18n="p1">Wonder</b><p data-i18n="p1d">Ask a question about anything.</p></li>
+        <li class="reveal"><span class="step">2</span><b data-i18n="p2">Discover</b><p data-i18n="p2d">Explore the answer through play.</p></li>
+        <li class="reveal"><span class="step">3</span><b data-i18n="p3">Create</b><p data-i18n="p3d">Make something of your own.</p></li>
+        <li class="reveal"><span class="step">4</span><b data-i18n="p4">Share</b><p data-i18n="p4d">Teach a friend and giggle together.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- $MAI TOKEN -->
+  <section class="section" id="token">
+    <div class="wrap">
+      <p class="eyebrow center reveal" data-i18n="tokEyebrow">Community token</p>
+      <h2 class="center reveal">$MAI</h2>
+      <p class="center reveal" data-i18n="tokText">Fair launch on a Flap bonding curve, on BNB Chain. 100% transparent: every number here can be checked on-chain.</p>
+
+      <div class="token reveal">
+        <p class="token-label" data-i18n="tokCa">Contract address (BNB Chain)</p>
+        <div class="address">
+          <code id="ca">0x46d67deb8333ece606b57eb2b68b0576b2db7777</code>
+          <button type="button" class="btn primary" id="copyCa" data-i18n="tokCopy">Copy</button>
+        </div>
+
+        <div class="raised">
+          <p class="raised-label" data-i18n="raisedLabel">$MAI has sent to Giggle Academy</p>
+          <p class="raised-value"><b id="raisedBnb">…</b> <span>BNB</span></p>
+          <p class="raised-usd" id="raisedUsd"></p>
+          <p class="raised-status" aria-live="off"><i class="dot" aria-hidden="true"></i><span id="raisedStatus" data-i18n="raisedLoading">Reading BNB Chain…</span> <time id="raisedTime"></time></p>
+          <a class="raised-verify" href="https://flap.sh/bnb/0x46d67deb8333ece606b57eb2b68b0576b2db7777/taxinfo" target="_blank" rel="noopener" data-i18n="raisedVerify">Verify on Flap</a>
+        </div>
+
+        <div class="tax">
+          <p class="tax-total"><b>3%</b><span data-i18n="tokTax">tax on every buy and sell</span></p>
+          <div class="split" aria-hidden="true"><i class="hold">70%</i><i class="give">30%</i></div>
+          <ul class="shares">
+            <li class="hold"><b>70%</b><h3 data-i18n="tokHold">Rewards to holders</h3><p data-i18n="tokHoldNote">Of the tax, paid in BNB to wallets holding more than 10,000 $MAI.</p></li>
+            <li class="give"><b>30%</b><h3 data-i18n="tokGive">Donated to the Giggle wallet</h3><p data-i18n="tokGiveNote">Of the tax, sent automatically once it adds up to about $4.</p></li>
+          </ul>
+        </div>
+
+        <p class="token-label" data-i18n="tokWallet">Donation wallet (labelled “giggle fund” on Flap)</p>
+        <a class="wallet" href="https://bscscan.com/address/0xC7f501D25Ea088aeFCa8B4b3ebD936aAe12bF4A4" target="_blank" rel="noopener">0xC7f501D25Ea088aeFCa8B4b3ebD936aAe12bF4A4</a>
+
+        <div class="actions">
+          <a class="btn primary" href="https://flap.sh/bnb/0x46d67deb8333ece606b57eb2b68b0576b2db7777" target="_blank" rel="noopener" data-i18n="tokFlap">View on Flap</a>
+          <a class="btn ghost" href="https://bscscan.com/token/0x46d67deb8333ece606b57eb2b68b0576b2db7777" target="_blank" rel="noopener">BscScan</a>
+          <a class="btn ghost" href="https://flap.sh/bnb/0x46d67deb8333ece606b57eb2b68b0576b2db7777/taxinfo" target="_blank" rel="noopener" data-i18n="tokVault">Check the vault</a>
+        </div>
+
+        <p class="risk" data-i18n="tokRisk">⚠️ For adults 18+ only. Crypto tokens are very volatile and you can lose all the money you put in. This is not financial advice. $MAI is a community token that is not issued or endorsed by Giggle Academy, Binance or BNB Chain.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- POSTS FROM X -->
+  <section class="section" id="posts">
+    <div class="wrap">
+      <p class="eyebrow center reveal" data-i18n="postsEyebrow">From X</p>
+      <h2 class="center reveal" data-i18n="postsTitle">MAI's latest posts</h2>
+      <p class="center reveal" data-i18n="postsText">Fresh news, drawings and giggles straight from our X account.</p>
+      <div class="posts" id="posts-list" aria-live="polite">
+        <p class="posts-note" data-i18n="postsLoading">Fetching posts…</p>
+      </div>
+      <p class="center"><a class="btn primary" href="https://x.com/maimascotbsc" target="_blank" rel="noopener" data-i18n="postsAll">See all posts on X</a></p>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="wrap">
+      <div class="cta reveal">
+        <div class="cta-mai"><span data-mascot="wave"></span></div>
+        <div>
+          <h2 data-i18n="joinTitle">Come giggle with us!</h2>
+          <p data-i18n="joinText">Follow MAI for new adventures, drawings and fun learning moments.</p>
+          <div class="actions">
+            <a class="btn primary" href="https://x.com/maimascotbsc" target="_blank" rel="noopener">@maimascotbsc</a>
+            <a class="btn ghost" href="https://www.giggleacademy.com" target="_blank" rel="noopener" data-i18n="visitGA">Visit Giggle Academy</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<nav class="tabbar" id="tabbar" aria-label="Sections">
+  <a href="#about"><span aria-hidden="true">🐰</span><b data-i18n="tabAbout">MAI</b></a>
+  <a href="#pillars"><span aria-hidden="true">💛</span><b data-i18n="tabLove">Love</b></a>
+  <a href="#play"><span aria-hidden="true">🎮</span><b data-i18n="tabPlay">Play</b></a>
+  <a href="#path"><span aria-hidden="true">🗺️</span><b data-i18n="tabPath">Map</b></a>
+  <a href="#token"><span aria-hidden="true">🪙</span><b>$MAI</b></a>
+  <a href="#posts"><span aria-hidden="true">📰</span><b data-i18n="tabPosts">Posts</b></a>
+</nav>
+
+<footer>
+  <div class="wrap">
+    <b>MAI</b>
+    <p data-i18n="disclaimer">MAI is an independent fan project. It is not affiliated with, endorsed by, or operated by Giggle Academy, Binance or BNB Chain. Nothing on this page is financial advice.</p>
+  </div>
+</footer>
+
+<canvas id="confetti" aria-hidden="true"></canvas>
+<script src="script.js"></script>
+</body>
+</html>

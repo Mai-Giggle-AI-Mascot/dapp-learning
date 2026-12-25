@@ -1,0 +1,14 @@
+{
+	admin off
+	auto_https off
+}
+
+:{$PORT:8080} {
+	root * /srv
+	encode zstd gzip
+	@pages not path /assets/*
+	header @pages Cache-Control "no-cache"
+	@assets path /assets/*
+	header @assets Cache-Control "public, max-age=86400"
+	file_server
+}
